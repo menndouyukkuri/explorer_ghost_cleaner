@@ -42,13 +42,17 @@ pub fn run_app() -> Result<(), Box<dyn Error>> {
 	// Load config
 	let config = load_config();
 
+	// Initialize system before spawning worker
+	let sys = system_ext::new_proc_system()
+		.map_err(|e| format!("Failed to initialize system: {}", e))?;
+
 	// Channels
 	let (cmd_worker_exit_send, cmd_worker_exit_recv) = mpsc::channel();
 	let (rpt_worker_exit_send, rpt_worker_exit_recv) = mpsc::channel();
 
 	// Worker thread (terminates on Ok(()) or channel disconnection)
 	let worker_handle = thread::spawn(move || {
-		run_worker(config, cmd_worker_exit_recv);
+		run_worker(config, sys, cmd_worker_exit_recv);
 		let _ = rpt_worker_exit_send.send(());  // Even if a panic occurs, the main thread can terminate because 'rpt_worker_exit_send' is dropped
 	});
 
@@ -80,12 +84,9 @@ fn load_config() -> Config {
 }
 
 
-fn run_worker(config: Config, exit_recv: mpsc::Receiver<()>) {
+fn run_worker(config: Config, mut sys: sysinfo::System, exit_recv: mpsc::Receiver<()>) {
 	use system_ext::ProcSystemTrait;
 	use worker::Inspector;
-
-	// Initialize system
-	let mut sys = system_ext::new_proc_system();
 
 	// Initialize inspector
 	let mut inspector = Inspector::new();

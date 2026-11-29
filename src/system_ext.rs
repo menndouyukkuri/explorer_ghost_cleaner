@@ -23,7 +23,7 @@ impl ProcSystemTrait for System {
 }
 
 
-pub(super) fn new_proc_system() -> System {
+pub(super) fn new_proc_system() -> Result<System, sysinfo::Error> {
 	System::new_with_specifics(
 		RefreshKind::nothing().with_processes(
 			ProcessRefreshKind::nothing()

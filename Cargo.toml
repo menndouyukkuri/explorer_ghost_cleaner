@@ -1,6 +1,6 @@
 [package]
 name = "explorer_ghost_cleaner"
-version = "0.1.5"
+version = "0.1.6"
 
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/menndouyukkuri/explorer_ghost_cleaner"
@@ -18,7 +18,7 @@ rust-version = "1.95"
 
 
 [dependencies]
-toml = "1.1"
+toml = "1.2"
 
 serde = {
 	version = "1.0",
@@ -28,7 +28,7 @@ serde = {
 }
 
 tray-item = "0.10"
-sysinfo = "0.39"
+sysinfo = "0.40"
 
 windows = {
 	version = "0.62",
