@@ -1,6 +1,6 @@
 [package]
 name = "explorer_ghost_cleaner"
-version = "0.1.6"
+version = "0.1.7"
 
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/menndouyukkuri/explorer_ghost_cleaner"
@@ -31,7 +31,7 @@ tray-item = "0.10"
 sysinfo = "0.40"
 
 windows = {
-	version = "0.62",
+	version = "0.101",
 	features = [
 		"Win32_Foundation",
 		"Win32_UI_WindowsAndMessaging",
@@ -47,4 +47,3 @@ winres = "0.1"
 inherits = "release"
 lto = "fat"
 codegen-units = 1
-strip = "debuginfo"

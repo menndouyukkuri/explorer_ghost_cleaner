@@ -242,7 +242,7 @@ SOFTWARE.
 ================================================================================
 License: MIT
 Used by:
-  - libc 0.2.191
+  - libc 0.2.192
       Repository: https://github.com/rust-lang/libc
 
 --------------------------------------------------------------------------------
@@ -413,21 +413,41 @@ Used by:
   - winapi-x86_64-pc-windows-gnu 0.4.0
       Authors: Peter Atashian <retep998@gmail.com>
       Repository: https://github.com/retep998/winapi-rs
+  - windows-collections 0.101.0
+      Repository: https://github.com/microsoft/windows-rs
   - windows-collections 0.3.2
+      Repository: https://github.com/microsoft/windows-rs
+  - windows-core 0.101.0
       Repository: https://github.com/microsoft/windows-rs
   - windows-core 0.62.2
       Repository: https://github.com/microsoft/windows-rs
+  - windows-future 0.101.0
+      Repository: https://github.com/microsoft/windows-rs
   - windows-future 0.3.2
+      Repository: https://github.com/microsoft/windows-rs
+  - windows-implement 0.101.0
       Repository: https://github.com/microsoft/windows-rs
   - windows-implement 0.60.2
       Repository: https://github.com/microsoft/windows-rs
+  - windows-interface 0.101.0
+      Repository: https://github.com/microsoft/windows-rs
   - windows-interface 0.59.3
+      Repository: https://github.com/microsoft/windows-rs
+  - windows-link 0.101.0
       Repository: https://github.com/microsoft/windows-rs
   - windows-link 0.2.1
       Repository: https://github.com/microsoft/windows-rs
+  - windows-numerics 0.101.0
+      Repository: https://github.com/microsoft/windows-rs
   - windows-numerics 0.3.1
       Repository: https://github.com/microsoft/windows-rs
+  - windows-reference 0.101.0
+      Repository: https://github.com/microsoft/windows-rs
+  - windows-result 0.101.0
+      Repository: https://github.com/microsoft/windows-rs
   - windows-result 0.4.1
+      Repository: https://github.com/microsoft/windows-rs
+  - windows-strings 0.101.0
       Repository: https://github.com/microsoft/windows-rs
   - windows-strings 0.5.1
       Repository: https://github.com/microsoft/windows-rs
@@ -437,7 +457,13 @@ Used by:
   - windows-targets 0.52.6
       Authors: Microsoft
       Repository: https://github.com/microsoft/windows-rs
+  - windows-threading 0.101.0
+      Repository: https://github.com/microsoft/windows-rs
   - windows-threading 0.2.1
+      Repository: https://github.com/microsoft/windows-rs
+  - windows-time 0.101.0
+      Repository: https://github.com/microsoft/windows-rs
+  - windows 0.101.0
       Repository: https://github.com/microsoft/windows-rs
   - windows 0.62.2
       Repository: https://github.com/microsoft/windows-rs
@@ -531,13 +557,13 @@ Used by:
   - quote 1.0.47
       Authors: David Tolnay <dtolnay@gmail.com>
       Repository: https://github.com/dtolnay/quote
-  - serde 1.0.229
+  - serde 1.0.230
       Authors: Erick Tryzelaar <erick.tryzelaar@gmail.com>, David Tolnay <dtolnay@gmail.com>
       Repository: https://github.com/serde-rs/serde
-  - serde_core 1.0.229
+  - serde_core 1.0.230
       Authors: Erick Tryzelaar <erick.tryzelaar@gmail.com>, David Tolnay <dtolnay@gmail.com>
       Repository: https://github.com/serde-rs/serde
-  - serde_derive 1.0.229
+  - serde_derive 1.0.230
       Authors: Erick Tryzelaar <erick.tryzelaar@gmail.com>, David Tolnay <dtolnay@gmail.com>
       Repository: https://github.com/serde-rs/serde
   - syn 2.0.119
@@ -639,7 +665,7 @@ SOFTWARE.
 ================================================================================
 License: MIT
 Used by:
-  - memchr 2.8.3
+  - memchr 2.8.4
       Authors: Andrew Gallant <jamslam@gmail.com>, bluss
       Repository: https://github.com/BurntSushi/memchr
 
@@ -672,7 +698,7 @@ THE SOFTWARE.
 ================================================================================
 License: MIT
 Used by:
-  - sysinfo 0.40.4
+  - sysinfo 0.40.5
       Authors: Guillaume Gomez <guillaume1.gomez@gmail.com>
       Repository: https://github.com/GuillaumeGomez/sysinfo
 
